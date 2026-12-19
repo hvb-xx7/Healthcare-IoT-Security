@@ -22,7 +22,19 @@ what reduces the risk.
    cryptography, one-time-password authentication)
 6. Organisational controls: working with security experts, bug bounty programmes
 
+## Security analysis (2026 update)
+
+[security-analysis.md](security-analysis.md) revisits the report from a defender's point of view:
+
+- architecture diagram with trust boundaries (implant, home monitor, programmer, manufacturer cloud)
+- attack surface and blast radius: one patient, every patient of one programmer, or a whole device family
+- STRIDE threat model per component
+- attack scenario mapped to MITRE ATT&CK for ICS
+- public cases since then (Abbott/St. Jude 2017, Medtronic CareLink 2018, Medtronic Conexus 2019)
+- what a hospital SOC can monitor around devices that produce no logs, with an example Splunk search
+- incident response considerations when the asset is a medical device
+
 ## Context
 
-Student work from 2021, kept as a record of my early research. My current work is in SOC operations,
-incident response and detection engineering.
+Student work from 2021, kept as a record of my early research. The security analysis above is how I
+would approach the same system today, from SOC operations, incident response and detection engineering.
